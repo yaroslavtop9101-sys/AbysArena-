@@ -1,0 +1,7 @@
+build/
+.gradle/
+.cxx/
+*.apk
+*.aab
+*.exe
+abyss_save.txt
